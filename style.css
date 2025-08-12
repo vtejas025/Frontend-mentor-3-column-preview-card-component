@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+:root{
+    --gold500: hsl(31, 77%, 52%);
+    --cyan800: hsl(184, 100%, 22%);
+    --green950: hsl(179, 100%, 13%);
+    --white: hsla(0, 0%, 100%, 0.75);
+    --gray100: hsl(0, 0%, 95%);
+    --val: 1rem;
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    width: calc(clamp(20rem,75vw,31.25rem) - 5.5rem);
+    height: calc(clamp(62.5rem,88vh,82.5rem));
+    margin-block: 6vh;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: linear-gradient(
+    to bottom,
+    var(--gold500) 0%,
+    var(--gold500) 33%,
+    var(--cyan800) 33%,
+    var(--cyan800) 67%,
+    var(--green950) 67%,
+    var(--green950) 100%
+    );
+    padding-inline-start: 3rem;
+    padding-inline-end: 2.5rem;
+    font-family: 'Lexend Deca',sans-serif;
+    font-weight: 400;
+}
+.sedans,.luxury{
+    width: 100%; 
+    height: 33%;
+    color: var(--white);
+    line-height: 1.5rem;
+    position: relative;
+}
+img{
+    width: 25%;
+    height: 10%;
+    padding-block-start: clamp(1.875rem,3vh,2.75rem);
+}
+h1{
+    color: var(--gray100);
+    font-size: 2.4rem;
+    font-weight: 500;
+    margin: 0;
+    font-family: 'Big Shoulders',sans-serif;
+    padding-block: clamp(1.625rem,2.4vh,2.25rem);
+}
+p{
+    font-size: clamp(0.875rem,1.2vh,1rem);
+    margin: 0;
+}
+.button{
+    width: 8rem;
+    height: 2.75rem;
+    background-color: white;
+    color: var(--gold500);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3rem;
+    font-size: 0.9rem;
+    border:1px solid white;
+    position: absolute;
+    bottom: clamp(1.675rem,2.67vh,2.5rem);
+}
+.button:hover{
+    cursor: pointer;
+    color: var(--gray100);
+}
+.sedans .button:hover{
+    background-color: var(--gold500);
+}
+.suvs{
+    width: 100%;
+    height: 34%;
+    color: var(--white);
+    line-height: 1.5rem;
+    position: relative;
+}
+.suvs .button{
+    color: var(--cyan800);
+}
+.suvs .button:hover{
+    background-color: var(--cyan800);
+    color: var(--gray100);
+}
+.luxury .button{
+    color: var(--green950);
+}
+.luxury .button:hover{
+    background-color: var(--green950);
+    color: var(--gray100);
+}
+@media (min-width:50rem) {
+.card{
+width: clamp(50rem,64vw,64rem);
+height: clamp(23.5rem,68vh,42.5rem);
+margin-block-start: 22.5vh;
+margin-block-end: 17.5vh;
+background: linear-gradient(
+to right,
+var(--gold500) 0%,
+var(--gold500) 33.33%,
+var(--cyan800) 33.33%,
+var(--cyan800) 66.34%,
+var(--green950) 66.34%,
+var(--green950) 100%);
+padding-inline: 0;
+display: flex;
+}
+.sedans,.luxury{
+    height: 100%;
+    width: calc(33.33% - 6rem);
+    padding-inline: 3rem;
+}
+img{
+    width: 32%;
+    height: 7%;
+    padding-block-start: clamp(2rem,6.2vh,3rem)
+}
+h1{
+    padding-block: clamp(2rem,6.2vh,3rem);
+}
+.button{
+    width: 9rem;
+    bottom: clamp(1.675rem,6vh,3rem);
+}
+.suvs{
+    height: 100%;
+    width: calc(33.34% - 6rem);
+    padding-inline: 3rem;
+}
+}
