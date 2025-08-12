@@ -4,9 +4,9 @@ This is a solution to the [3-column preview card component challenge on Frontend
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
-
+- Solution URL: https://www.frontendmentor.io/solutions/3-column-preview-card-component-fJblqdySGy
+- Live Site URL: https://vtejas025.github.io/Frontend-mentor-3-column-preview-card-component/
+  
 ## Author
 
 - Frontend Mentor - vtejas025 https://www.frontendmentor.io/profile/vtejas025
